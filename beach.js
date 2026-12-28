@@ -43,9 +43,9 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-08',
-    name: 'STREETS OF THAILAND',
-    location: 'KOH SAMUI ,THAILAND',
-    videoId: '1vDW4FyFd78'
+    name: 'BEACH BAR LAZARONTE',
+    location: 'COSTA TENGUISE ,SPAIN',
+    videoId: 'UUS0o7n2T5U'
   },
   {
     id: 'CAM-09',
@@ -163,9 +163,9 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-28',
-    name: 'WEBCAMS ONLINE',
-    location: 'ALBUFERIA ,PORTUGAL',
-    videoId: 'GeQVAs9N490'
+    name: 'SHOWME CARIBBEAN',
+    location: 'MERMAID BEACH ,SPAIN',
+    videoId: '0ImA9IcyQwA'
   },
   {
     id: 'CAM-29',
@@ -205,15 +205,15 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-35',
-    name: 'PAESAGI DIGITALY',
-    location: 'LERICI ,ITALY',
-    videoId: 'tbQqobLDCSg'
+    name: 'WORLD LIVE CAMS',
+    location: 'MIAMI ,FLORIDA ,USA',
+    videoId: 'S6-nUA639zE'
   },
   {
     id: 'CAM-36',
-    name: 'PAESAGI DIGITALY',
-    location: 'CATTOLICA ,ITALY',
-    videoId: '5QVUohwo8ss'
+    name: 'CITY OF DANIA BEACH PIER',
+    location: 'DANIA BEACH ,FLORIDA ,USA',
+    videoId: 'o1eTLR7Degs'
   },
   {
     id: 'CAM-37',

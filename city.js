@@ -229,9 +229,9 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-39',
-    name: 'SAIMA TELECOM',
-    location: 'ALA-TOO SQUARE, BISKHEK, KYRGYSTAN',
-    videoId: 'GQRnp3GLx1U'
+    name: 'LA TIMES STUDIO',
+    location: 'HOLLYWOOD ,LOS ANGELES ,USA',
+    videoId: 'YHWJd_DNgKY'
   },
   {
     id: 'CAM-40',

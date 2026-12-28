@@ -85,9 +85,9 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-15',
-    name: 'DJUMACAM',
-    location: 'DJUMA ,RPA',
-    videoId: '4xaPISwTpJ8'
+    name: 'CATBIRDSTV',
+    location: 'UKRAINE',
+    videoId: 'KSBnRkCeRRw'
   },
   {
     id: 'CAM-16',
@@ -199,9 +199,9 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-34',
-    name: 'FURBALL FARM CAT SANCTUARY',
-    location: 'MINNESOTA ,USA',
-    videoId: 'zOnbqMaxVZ0'
+    name: 'Cat TV Fish Tank 4K | Real Aquarium Ambience',
+    location: 'ANYWHERE',
+    videoId: 'wVWLrwqsq3c'
   },
   {
     id: 'CAM-35',
@@ -211,9 +211,9 @@ const cameraFeeds = [
   },
   {
     id: 'CAM-36',
-    name: 'FOF RESCUE CENTER',
-    location: 'OHIO ,USA',
-    videoId: 'KY0gAuv8qgo'
+    name: 'EXPLORE EAGLE NEST CAMS',
+    location: 'CATALINA ISLAND',
+    videoId: 'wfuqjSNXZ14'
   },
   {
     id: 'CAM-37',
